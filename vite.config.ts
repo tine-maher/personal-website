@@ -41,6 +41,10 @@ export default defineConfig({
           __dirname,
           "articles/start-owning-your-data-with-local-ai/index.html"
         ),
+        articleMachine2026: resolve(
+          __dirname,
+          "articles/2026-the-year-of-machine-versus-machine/index.html"
+        ),
       },
       output: {
         manualChunks: {

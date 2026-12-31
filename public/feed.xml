@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Tine Maher — Notes</title>
+    <link>https://tinemaher.com/notes/</link>
+    <description>Thesis notes on AI agent security and control planes.</description>
+    <language>en-us</language>
+    <item>
+      <title>Ethical Enterprise AI Integration &amp; System Ownership</title>
+      <link>https://tinemaher.com/articles/enterprise-ai-ethical-integration-and-system-ownership/</link>
+    </item>
+    <item>
+      <title>AI Regulatory Frameworks and Data Privacy</title>
+      <link>https://tinemaher.com/articles/ai-regulatory-frameworks-and-data-privacy/</link>
+    </item>
+    <item>
+      <title>Start owning your data with local AI</title>
+      <link>https://tinemaher.com/articles/start-owning-your-data-with-local-ai/</link>
+    </item>
+  </channel>
+</rss>

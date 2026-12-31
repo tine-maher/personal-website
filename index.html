@@ -174,6 +174,7 @@
     .project-list a {
       color: #d8dbde;
       text-decoration: none;
+      cursor: pointer;
     }
 
     .article-row a:hover,
@@ -242,18 +243,13 @@
       margin-bottom: 8px;
     }
 
-    .project-list a {
-      color: #f0f1f2;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .project-list a:hover {
-      color: #fff;
-    }
-
     .project-name {
       color: #f0f1f2;
+    }
+
+    .project-list a.project-name {
+      display: inline;
+      color: #d8dbde;
     }
 
     .project-name-muted {
@@ -405,7 +401,7 @@
   {"@context":"https://schema.org","@type":"WebSite","name":"tinemaher.com","url":"https://tinemaher.com/","description":"Portfolio and article archive focused on AI infrastructure and applied AI strategy.","author":{"@type":"Person","name":"Tine Maher","url":"https://tinemaher.com/"},"publisher":{"@type":"Person","name":"Tine Maher","url":"https://tinemaher.com/"},"inLanguage":"en-US","potentialAction":{"@type":"SearchAction","target":"https://tinemaher.com/?q={search_term_string}","query-input":"required name=search_term_string"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ItemList","name":"Latest Articles","itemListElement":[{"@type":"ListItem","position":1,"url":"https://tinemaher.com/articles/why-you-should-not-trust-ai-companies-and-llms/"},{"@type":"ListItem","position":2,"url":"https://tinemaher.com/articles/ai-regulatory-frameworks-and-data-privacy/"},{"@type":"ListItem","position":3,"url":"https://tinemaher.com/articles/enterprise-ai-ethical-integration-and-system-ownership/"},{"@type":"ListItem","position":4,"url":"https://tinemaher.com/articles/mckinsey-just-dropped-their-2025-ai-report/"},{"@type":"ListItem","position":5,"url":"https://tinemaher.com/articles/autonomous-revenue-orchestration/"},{"@type":"ListItem","position":6,"url":"https://tinemaher.com/articles/when-ai-integration-fails-klarna-reverses-ai-push/"},{"@type":"ListItem","position":7,"url":"https://tinemaher.com/articles/start-owning-your-data-with-local-ai/"}]}
+  {"@context":"https://schema.org","@type":"ItemList","name":"Latest Articles","itemListElement":[{"@type":"ListItem","position":1,"url":"https://tinemaher.com/articles/2026-the-year-of-machine-versus-machine/"},{"@type":"ListItem","position":2,"url":"https://tinemaher.com/articles/why-you-should-not-trust-ai-companies-and-llms/"},{"@type":"ListItem","position":3,"url":"https://tinemaher.com/articles/ai-regulatory-frameworks-and-data-privacy/"},{"@type":"ListItem","position":4,"url":"https://tinemaher.com/articles/enterprise-ai-ethical-integration-and-system-ownership/"},{"@type":"ListItem","position":5,"url":"https://tinemaher.com/articles/mckinsey-just-dropped-their-2025-ai-report/"},{"@type":"ListItem","position":6,"url":"https://tinemaher.com/articles/autonomous-revenue-orchestration/"},{"@type":"ListItem","position":7,"url":"https://tinemaher.com/articles/when-ai-integration-fails-klarna-reverses-ai-push/"},{"@type":"ListItem","position":8,"url":"https://tinemaher.com/articles/start-owning-your-data-with-local-ai/"}]}
   </script>
 </head>
 
@@ -428,6 +424,10 @@
         <section class="articles-grid" aria-label="Articles">
           <div class="year-col mono">2026</div>
           <ul class="article-rows">
+            <li class="article-row">
+              <a href="/articles/2026-the-year-of-machine-versus-machine/">2026: The Year of Machine Versus Machine</a>
+              <span class="tag-item mono">ADVERSARIAL AUTONOMY</span>
+            </li>
             <li class="article-row">
               <a href="/articles/why-you-should-not-trust-ai-companies-and-llms/">Why you shouldn't trust AI Companies and their LLM's</a>
               <span class="tag-item mono">AI, LLM'S</span>
@@ -477,8 +477,8 @@
           <div class="label mono">WHAT</div>
           <ul class="project-list">
             <li>
-              <span class="project-name"><a href="https://blekline.com" target="_blank" rel="noopener">Blekline</a> |
-                Execution platform for runtime policy, act runs, and cells</span>
+              <a class="project-name" href="https://blekline.com" target="_blank" rel="noopener noreferrer">Blekline |
+                Execution platform for runtime policy, act runs, and cells</a>
               <span class="project-status-inline mono">BUILDING</span>
             </li>
             <li>
